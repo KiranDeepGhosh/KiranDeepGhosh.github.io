@@ -327,7 +327,7 @@ nav a:focus-visible {
 }
 #publications .publication-links a:hover { color: var(--publication-accent); border-color: var(--publication-accent); }
 #publications a:focus-visible { outline: 2px solid var(--publication-accent); outline-offset: 4px; }
-#publications .thesis-heading { border-top: 1px solid #d9e1e5; padding-top: 1.25rem; margin-top: 0.5rem; }
+#publications .thesis-heading { border-top: none; padding-top: 1.25rem; margin-top: 0.5rem; }
 @media (max-width: 540px) {
   #publications .publication { grid-template-columns: 1fr; gap: 0.65rem; }
   #publications .publication-content { overflow-wrap: anywhere; }
